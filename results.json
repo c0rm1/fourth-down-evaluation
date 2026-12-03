@@ -1,0 +1,183 @@
+{
+  "plays": 27661,
+  "go_rate_by_season": {
+    "2019": 0.1632,
+    "2020": 0.191,
+    "2021": 0.2072,
+    "2022": 0.1885,
+    "2023": 0.1973,
+    "2024": 0.2039,
+    "2025": 0.2329
+  },
+  "split": {
+    "train": "2019-2023",
+    "validation": "2024",
+    "test": "2025 to date",
+    "n_test": 3997
+  },
+  "always_kick": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 931,
+    "tn": 3066,
+    "accuracy": 0.7671,
+    "precision": 0.0,
+    "recall": 0.0,
+    "specificity": 1.0,
+    "f1": 0.0,
+    "balanced_accuracy": 0.5,
+    "kappa": 0.0,
+    "auc": 0.5,
+    "average_precision": 0.2217,
+    "brier": 0.2329,
+    "log_loss": 6.4359,
+    "threshold": 0.5
+  },
+  "Logistic regression": {
+    "at_0.5": {
+      "tp": 452,
+      "fp": 165,
+      "fn": 479,
+      "tn": 2901,
+      "accuracy": 0.8389,
+      "precision": 0.7326,
+      "recall": 0.4855,
+      "specificity": 0.9462,
+      "f1": 0.584,
+      "balanced_accuracy": 0.7158,
+      "kappa": 0.4891,
+      "auc": 0.8832,
+      "average_precision": 0.6935,
+      "brier": 0.1126,
+      "log_loss": 0.353,
+      "threshold": 0.5
+    },
+    "at_val_f1_threshold": {
+      "tp": 718,
+      "fp": 557,
+      "fn": 213,
+      "tn": 2509,
+      "accuracy": 0.8074,
+      "precision": 0.5631,
+      "recall": 0.7712,
+      "specificity": 0.8183,
+      "f1": 0.651,
+      "balanced_accuracy": 0.7948,
+      "kappa": 0.5223,
+      "auc": 0.8832,
+      "average_precision": 0.6935,
+      "brier": 0.1126,
+      "log_loss": 0.353,
+      "threshold": 0.26
+    }
+  },
+  "Gradient boosting": {
+    "at_0.5": {
+      "tp": 659,
+      "fp": 106,
+      "fn": 272,
+      "tn": 2960,
+      "accuracy": 0.9054,
+      "precision": 0.8614,
+      "recall": 0.7078,
+      "specificity": 0.9654,
+      "f1": 0.7771,
+      "balanced_accuracy": 0.8366,
+      "kappa": 0.7178,
+      "auc": 0.9633,
+      "average_precision": 0.8938,
+      "brier": 0.0656,
+      "log_loss": 0.2128,
+      "threshold": 0.5
+    },
+    "at_val_f1_threshold": {
+      "tp": 791,
+      "fp": 234,
+      "fn": 140,
+      "tn": 2832,
+      "accuracy": 0.9064,
+      "precision": 0.7717,
+      "recall": 0.8496,
+      "specificity": 0.9237,
+      "f1": 0.8088,
+      "balanced_accuracy": 0.8867,
+      "kappa": 0.747,
+      "auc": 0.9633,
+      "average_precision": 0.8938,
+      "brier": 0.0656,
+      "log_loss": 0.2128,
+      "threshold": 0.28
+    }
+  },
+  "mcnemar_gb_vs_lr": {
+    "a_right_b_wrong": 380,
+    "a_wrong_b_right": 114,
+    "chi2": 142.15587044534414,
+    "p": 8.990824125522685e-33
+  },
+  "bootstrap_auc_gb_minus_lr": {
+    "mean": 0.08024186098780958,
+    "ci95": [
+      0.07007628636959143,
+      0.09041845823775799
+    ],
+    "p_le_0": 0.0
+  },
+  "calibration_ece": {
+    "Logistic regression": 0.0233,
+    "Gradient boosting": 0.029
+  },
+  "calibration_in_the_large": {
+    "actual_2025_go_rate": 0.2329,
+    "Logistic regression": 0.2273,
+    "Gradient boosting": 0.2093
+  },
+  "cv": {
+    "random 5-fold": [
+      0.9554,
+      0.0035
+    ],
+    "grouped by game 5-fold": [
+      0.9546,
+      0.0056
+    ],
+    "random 5-fold WITH post-snap wpa/epa (leak)": [
+      0.9971,
+      0.0005
+    ],
+    "forward in time (train <=2023, test 2025)": [
+      0.9633,
+      0.0
+    ]
+  },
+  "learning_curve": [
+    [
+      250,
+      0.9018103688071171
+    ],
+    [
+      500,
+      0.9124887981765989
+    ],
+    [
+      1000,
+      0.9359928336356687
+    ],
+    [
+      2000,
+      0.9483227218171232
+    ],
+    [
+      4000,
+      0.9538246651013892
+    ],
+    [
+      8000,
+      0.9590782239355727
+    ],
+    [
+      19667,
+      0.9632884980132748
+    ]
+  ]
+}
